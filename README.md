@@ -1,22 +1,29 @@
+<!-- profile:begin (automatisch gepflegt von profile-sync, nicht von Hand ändern) -->
+<p align="center"><img src="assets/banner.png" alt="Ahmad Al Zoubi" width="100%" /></p>
 <h1 align="center">Ahmad Al Zoubi</h1>
-<h3 align="center">Lead Developer @ NORD/LB · Freelance Cloud / Software Engineer</h3>
-<p align="center"><i>Java · Spring Boot · Kubernetes · GitOps — regulated platforms, end-to-end</i></p>
+<h3 align="center">Platform, backend and cloud architect</h3>
+<p align="center"><i>Java · Spring Boot · Kubernetes · GitOps · Camunda 8 · n8n</i></p>
 
 <p align="center">
   <a href="https://profile.zoubicloud.com"><img src="https://img.shields.io/badge/Portfolio-profile.zoubicloud.com-2563eb?style=for-the-badge" alt="Portfolio" /></a>
   <a href="https://linkedin.com/in/ahmad-al-zoubi-ai"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:ahmad.alzoubi@icloud.com"><img src="https://img.shields.io/badge/Email-ahmad.alzoubi@icloud.com-4b5563?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email" /></a>
-  <img src="https://img.shields.io/badge/Status-Available%20for%20Freelance-10b981?style=for-the-badge" alt="Available for Freelance" />
+  <img src="https://img.shields.io/badge/Status-Available%20for%20scoped%20consulting-10b981?style=for-the-badge" alt="Available for scoped consulting" />
 </p>
+<!-- profile:end -->
 
 ---
 
 ### Currently
 
-- Leading **Credit Origination** platform engineering at **NORD/LB** (Hannover, hybrid) — clear architectures, GitOps delivery, growing engineers for a regulated banking domain.
-- **Open for freelance engagements** in Cloud / Java / DevOps — consulting, architecture reviews, platform build-ups.
-- Maintaining **[Wasilah](https://wasilah.net)** — B2B healthcare procurement platform for MENA I built end-to-end (Spring Boot 4 / Astro / k3s). Founder + CTO 2025–2026, now solo-maintained reference implementation.
-- Running a multi-cluster homelab (k3s prod + k3d dev) for R&D + production infra.
+- Building three live, trilingual platforms end to end:
+  **[Athar](https://openathar.org)** (prayer times, Qibla, a public API and an iPhone app; free and ad-free),
+  **[uni-exam](https://exam.zoubicloud.com)** (exam drafts with a measured AI-solvability score) and
+  **[Wasilah](https://wasilah.net)** (procurement for healthcare in MENA, request to invoice).
+- Lead developer for enterprise platforms at **NORD/LB** (Hannover, hybrid): replacing historically grown complexity with modular architectures, CI/CD and cloud delivery.
+- Available for **scoped consulting and implementation packages**, remote first (8–12 hrs/week; healthcare, B2B SaaS, industry, energy and logistics).
+- Publishing small offline-first apps as **Qindil**, e.g. [Daftar](https://github.com/aazoubi/daftar).
+- Running a multi-cluster homelab (k3s prod + k3d dev) for R&D and production infrastructure.
 
 ### Focus
 
@@ -31,7 +38,7 @@
 ### About
 
 - Based between **Hannover, Germany** and **Amman, Jordan**.
-- **13+ years** across banking, insurance, mainframe-to-cloud migrations, and full-stack platform ownership.
+- **13+ years** across banking, insurance, mainframe-to-cloud migrations and full-stack platform ownership.
 - Languages: Arabic (native) · German (business fluent) · English (advanced) · Polish (basics).
 - Architecture mindset: hexagonal + Spring Modulith for systems that evolve safely; clean GitOps with ArgoCD; agentic automation where it actually saves hours.
 
@@ -45,44 +52,34 @@
 
 ### Journey
 
-| Period       | Role                                              | Highlights                                                                 |
-|--------------|---------------------------------------------------|----------------------------------------------------------------------------|
-| 2013 – 2016  | Java EE Developer · Concordia Versicherung        | Vertriebsplattform, SOAP + BiPRO, Sparx EA architecture modelling.         |
-| 2016 – 2017  | Software Developer · Talanx Systeme AG            | BIN-KFZ eVB interface + Harpoon RCP framework for industrial insurance.    |
-| 2017 – 2025  | Cloud Engineer · NORD/LB                          | TaCo/BaseOne, GATE24 — Assembler/COBOL/z/OS → Azure microservices.         |
-| 2025 →       | Lead Developer · NORD/LB Credit Origination       | Platform build-up, clean architectures, GitOps delivery, people growth.    |
-| 2025 – 2026  | Founder & CTO · Wasilah (now solo-maintained)     | End-to-end B2B healthcare procurement for MENA on Spring Boot 4 / k3s.     |
-| 2026 →       | Freelance Cloud / Software Engineer               | **Open for engagements** — architecture, GitOps, regulated platforms.      |
+| Period       | Role                                                    | Highlights                                                                 |
+|--------------|---------------------------------------------------------|----------------------------------------------------------------------------|
+| 2013 – 2017  | Java / JEE developer · Concordia, Talanx Systeme AG     | SOAP + BiPRO + eVB interfaces, Sparx EA architecture modelling.            |
+| 2017 – 2025  | Cloud engineer · NORD/LB                                | TaCo/BaseOne, GATE24: Assembler/COBOL/z/OS → Azure microservices.          |
+| 2025 →       | Lead developer enterprise platforms · NORD/LB           | Platform build-up, clean architectures, GitOps delivery, people growth.    |
+| 2025 →       | Founder and lead architect · Wasilah, Athar, uni-exam   | Live, trilingual web and API platforms from greenfield to production.      |
+| 08/2026 →    | Independent platform, backend and AI automation architect | **Scoped consulting**: architecture, GitOps, workflow automation.          |
 
 ### Selected Work
 
-- **[profile.zoubicloud.com](https://profile.zoubicloud.com)** — portfolio + writings.
-- **[Wasilah](https://wasilah.net)** — B2B healthcare procurement platform (MENA). Spring Boot 4 / Astro / Keycloak / k3s / GitOps.
-- **GATE24** (NORD/LB) — replaced 30+ year old payment-rail core with Azure microservices.
-- **Homelab Multi-Cluster** — prod k3s + dev k3d, ~50 services, fully GitOps via ArgoCD.
+- **[profile.zoubicloud.com](https://profile.zoubicloud.com)**: portfolio and writing.
+- **[Wasilah](https://wasilah.net)**: B2B healthcare procurement platform (MENA). Spring Boot 4 / Astro / Keycloak / k3s / GitOps.
+- **[Athar](https://openathar.org)**: prayer times, Qibla and a public API; the calculation core is a [Java library](https://github.com/openathar/athan-core-java).
+- **GATE24** (NORD/LB): replaced a 30+ year old payment-rail core with Azure microservices.
+- **Homelab multi-cluster**: prod k3s + dev k3d, ~50 services, fully GitOps via ArgoCD.
 
 ### Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=aazoubi&show_icons=true&count_private=true&hide_border=false&bg_color=0a0a0a&title_color=3b82f6&text_color=fafafa&icon_color=2563eb&border_color=1f1f1f" alt="Ahmad's GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aazoubi&layout=compact&hide_border=false&bg_color=0a0a0a&title_color=3b82f6&text_color=fafafa&border_color=1f1f1f" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=aazoubi&show_icons=true&count_private=true&hide_border=false&bg_color=24264a&title_color=e9b949&text_color=f2f3fa&icon_color=e9b949&border_color=1f1f3a" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aazoubi&layout=compact&hide_border=false&bg_color=24264a&title_color=e9b949&text_color=f2f3fa&border_color=1f1f3a" alt="Top languages" />
 </p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=aazoubi&theme=dark&hide_border=false&background=0a0a0a&stroke=1f1f1f&ring=3b82f6&fire=2563eb&currStreakLabel=3b82f6&sideNums=fafafa&currStreakNum=fafafa&dates=9ca3af&sideLabels=9ca3af" alt="Streak Stats" />
-</p>
-
-> Public account only. Enterprise activity at NORD/LB is behind private infrastructure — the badge below signals it exists without leaking details.
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Enterprise%20Contributions-NORD%2FLB%20(private)-4b5563?style=for-the-badge" alt="Enterprise Contributions at NORD/LB (private)" />
-  <img src="https://img.shields.io/badge/13%2B%20years-Java%20%C2%B7%20Spring%20%C2%B7%20DevOps-2563eb?style=for-the-badge" alt="13+ years experience" />
-  <img src="https://img.shields.io/badge/Domains-Banking%20%C2%B7%20Insurance%20%C2%B7%20Healthcare-4f46e5?style=for-the-badge" alt="Domain experience" />
-</p>
+> Public account only. Enterprise work at NORD/LB happens on private infrastructure.
 
 ### Writing
 
-Articles + posts on architecture, automation, and mind-vs-AI on [LinkedIn](https://linkedin.com/in/ahmad-al-zoubi-ai) — tagged `#ZoubiVision`.
+Articles and posts on architecture, automation and mind-vs-AI on [LinkedIn](https://linkedin.com/in/ahmad-al-zoubi-ai), tagged `#ZoubiVision`.
 
 ---
 
