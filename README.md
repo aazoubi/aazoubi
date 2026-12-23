@@ -5,10 +5,10 @@
 <p align="center"><i>Java · Spring Boot · Kubernetes · GitOps · Camunda 8 · n8n</i></p>
 
 <p align="center">
-  <a href="https://profile.zoubicloud.com"><img src="https://img.shields.io/badge/Portfolio-profile.zoubicloud.com-2563eb?style=for-the-badge" alt="Portfolio" /></a>
-  <a href="https://linkedin.com/in/ahmad-al-zoubi-ai"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:ahmad.alzoubi@icloud.com"><img src="https://img.shields.io/badge/Email-ahmad.alzoubi@icloud.com-4b5563?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email" /></a>
-  <img src="https://img.shields.io/badge/Status-Available%20for%20scoped%20consulting-10b981?style=for-the-badge" alt="Available for scoped consulting" />
+  <a href="https://profile.zoubicloud.com"><img src="https://img.shields.io/badge/Portfolio-profile.zoubicloud.com-e9b949?style=for-the-badge&labelColor=0b0b16" alt="Portfolio" /></a>
+  <a href="https://linkedin.com/in/ahmad-al-zoubi-ai"><img src="https://img.shields.io/badge/LinkedIn-0b0b16?style=for-the-badge&logo=linkedin&logoColor=e9b949" alt="LinkedIn" /></a>
+  <a href="mailto:ahmad.alzoubi@icloud.com"><img src="https://img.shields.io/badge/Email-ahmad.alzoubi@icloud.com-e9b949?style=for-the-badge&labelColor=0b0b16&logo=maildotru&logoColor=e9b949" alt="Email" /></a>
+  <img src="https://img.shields.io/badge/Status-Available%20for%20scoped%20consulting-e9b949?style=for-the-badge&labelColor=0b0b16" alt="Available for scoped consulting" />
 </p>
 <!-- profile:end -->
 
@@ -28,11 +28,11 @@
 ### Focus
 
 <p>
-  <img src="https://img.shields.io/badge/Backend-Java%2025%20%C2%B7%20Spring%20Boot%204%20%C2%B7%20Spring%20Modulith%20%C2%B7%20Hexagonal-2563eb?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Cloud%20%26%20DevOps-k3s%20%C2%B7%20ArgoCD%20%C2%B7%20Helm%20%C2%B7%20Azure%20%C2%B7%20GitHub%20Actions-4f46e5?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Identity-Keycloak%20%C2%B7%20OAuth2%20%2F%20OIDC%20%C2%B7%20Multi--realm%20SSO-059669?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Automation-n8n%20%C2%B7%20Camunda%208%20%C2%B7%20BPMN%20%C2%B7%20Local%20LLMs-ea580c?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Observability-Prometheus%20%C2%B7%20Grafana%20%C2%B7%20Loki-7c3aed?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Backend-Java%2025%20%C2%B7%20Spring%20Boot%204%20%C2%B7%20Spring%20Modulith%20%C2%B7%20Hexagonal-e9b949?style=for-the-badge&labelColor=0b0b16" />
+  <img src="https://img.shields.io/badge/Cloud%20%26%20DevOps-k3s%20%C2%B7%20ArgoCD%20%C2%B7%20Helm%20%C2%B7%20Azure%20%C2%B7%20GitHub%20Actions-e9b949?style=for-the-badge&labelColor=0b0b16" />
+  <img src="https://img.shields.io/badge/Identity-Keycloak%20%C2%B7%20OAuth2%20%2F%20OIDC%20%C2%B7%20Multi--realm%20SSO-e9b949?style=for-the-badge&labelColor=0b0b16" />
+  <img src="https://img.shields.io/badge/Automation-n8n%20%C2%B7%20Camunda%208%20%C2%B7%20BPMN%20%C2%B7%20Local%20LLMs-e9b949?style=for-the-badge&labelColor=0b0b16" />
+  <img src="https://img.shields.io/badge/Observability-Prometheus%20%C2%B7%20Grafana%20%C2%B7%20Loki-e9b949?style=for-the-badge&labelColor=0b0b16" />
 </p>
 
 ### About
