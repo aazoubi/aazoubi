@@ -71,8 +71,8 @@
 ### Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=aazoubi&show_icons=true&count_private=true&hide_border=false&bg_color=24264a&title_color=e9b949&text_color=f2f3fa&icon_color=e9b949&border_color=1f1f3a" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aazoubi&layout=compact&hide_border=false&bg_color=24264a&title_color=e9b949&text_color=f2f3fa&border_color=1f1f3a" alt="Top languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=aazoubi&show_icons=true&count_private=true&hide_border=false&bg_color=0b0b16&title_color=e9b949&text_color=fff3d6&icon_color=e9b949&border_color=2a2618" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aazoubi&layout=compact&hide_border=false&bg_color=0b0b16&title_color=e9b949&text_color=fff3d6&border_color=2a2618" alt="Top languages" />
 </p>
 
 > Public account only. Enterprise work at NORD/LB happens on private infrastructure.
