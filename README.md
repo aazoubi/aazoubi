@@ -1,7 +1,7 @@
 <!-- profile:begin (automatisch gepflegt von profile-sync, nicht von Hand ändern) -->
 <p align="center"><img src="assets/banner.png" alt="Ahmad Al Zoubi" width="100%" /></p>
 <h1 align="center">Ahmad Al Zoubi</h1>
-<h3 align="center">Platform, backend and cloud architect</h3>
+<h3 align="center">Platform, backend and cloud developer</h3>
 <p align="center"><i>Java · Spring Boot · Kubernetes · GitOps · Camunda 8 · n8n</i></p>
 
 <p align="center">
@@ -57,8 +57,8 @@
 | 2013 – 2017  | Java / JEE developer · Concordia, Talanx Systeme AG     | SOAP + BiPRO + eVB interfaces, Sparx EA architecture modelling.            |
 | 2017 – 2025  | Cloud engineer · NORD/LB                                | TaCo/BaseOne, GATE24: Assembler/COBOL/z/OS → Azure microservices.          |
 | 2025 →       | Lead developer enterprise platforms · NORD/LB           | Platform build-up, clean architectures, GitOps delivery, people growth.    |
-| 2025 →       | Founder and lead architect · Wasilah, Athar, uni-exam   | Live, trilingual web and API platforms from greenfield to production.      |
-| 08/2026 →    | Independent platform, backend and AI automation architect | **Scoped consulting**: architecture, GitOps, workflow automation.          |
+| 2025 →       | Founder and developer · Wasilah, Athar, uni-exam        | Live, trilingual web and API platforms from greenfield to production.      |
+| 08/2026 →    | Independent platform, backend and AI automation developer | **Scoped consulting**: architecture, GitOps, workflow automation.          |
 
 ### Selected Work
 
